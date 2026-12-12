@@ -1,0 +1,10 @@
+Insurance Claim Form
+
+Claim ID: CLM-007
+Customer Name: Rahul Verma
+Policy Number: POL-1007
+Incident Date: 2026-12-05
+Claim Amount: INR 1,20,000
+
+Incident Description:
+The customer's car was involved in a collision at an intersection.

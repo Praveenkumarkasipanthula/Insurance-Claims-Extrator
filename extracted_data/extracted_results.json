@@ -1,0 +1,65 @@
+{
+    "claim_001": {
+        "claim_id": "CLM-001",
+        "customer_name": "Ravi Kumar",
+        "policy_number": "POL-1001",
+        "incident_date": "2026-11-20",
+        "claim_amount": 45000
+    },
+    "claim_002": {
+        "claim_id": "CLM-002",
+        "customer_name": "Priya Sharma",
+        "policy_number": "POL-1002",
+        "incident_date": "2026-11-25",
+        "claim_amount": 75000
+    },
+    "claim_003": {
+        "claim_id": "CLM-003",
+        "customer_name": "Arjun Rao",
+        "policy_number": "POL-1003",
+        "incident_date": "2026-11-28",
+        "claim_amount": null
+    },
+    "claim_004": {
+        "claim_id": "CLM-004",
+        "customer_name": "Kiran Reddy",
+        "policy_number": "POL-1004",
+        "incident_date": "2026-12-01",
+        "claim_amount": 92000
+    },
+    "claim_005": {
+        "claim_id": "CLM-005",
+        "customer_name": "Suresh Varma",
+        "policy_number": "POL-1005",
+        "incident_date": "2026-12-03",
+        "claim_amount": 65000
+    },
+    "claim_007": {
+        "claim_id": "CLM-007",
+        "customer_name": "Rahul Verma",
+        "policy_number": "POL-1007",
+        "incident_date": "2026-12-05",
+        "claim_amount": 120000
+    },
+    "claim_008": {
+        "claim_id": "CLM-008",
+        "customer_name": "Ananya Das",
+        "policy_number": "POL-1008",
+        "incident_date": "2026-12-06",
+        "claim_amount": null
+    },
+    "claim_009": {
+        "claim_id": "CLM-009",
+        "customer_name": "Vikram Singh",
+        "policy_number": "POL-1009",
+        "incident_date": "2026-12-07",
+        "claim_amount": 32750
+    },
+    "claim_010": {
+        "claim_id": "CLM-010",
+        "customer_name": "Divya Rao",
+        "policy_number": "POL-1010",
+        "incident_date": "2026-12-07",
+        "claim_amount": 84000
+    }
+}

@@ -1,0 +1,5 @@
+Insurance Claim ID: CLM-001
+Customer Name: Ravi Kumar
+Policy Number: POL-1001
+Incident Date: 2026-11-20
+Claim Amount: INR 45,000

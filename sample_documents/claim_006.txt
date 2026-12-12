@@ -1,0 +1,10 @@
+Insurance Claim Form
+
+Claim ID: CLM-006
+Customer Name: Meera Nair
+Policy Number: POL-1006
+Incident Date: 2026-12-04
+Claim Amount: INR 58,500
+
+Incident Description:
+The insured vehicle was damaged by falling branches during a storm.

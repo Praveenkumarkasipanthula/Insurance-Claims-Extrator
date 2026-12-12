@@ -1,0 +1,10 @@
+Insurance Claim Form
+
+Claim ID: CLM-008
+Customer Name: Ananya Das
+Policy Number: POL-1008
+Incident Date: 2026-12-06
+Claim Amount: Not provided
+
+Incident Description:
+The customer reported damage to the front windshield. The repair estimate is pending.

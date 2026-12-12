@@ -1,0 +1,5 @@
+Claim Reference: CLM-002
+Insured Person: Priya Sharma
+Policy Ref: POL-1002
+Date of Accident: 25 November 2026
+Total Loss: INR 75,000

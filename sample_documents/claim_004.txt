@@ -1,0 +1,10 @@
+INSURANCE CLAIM FORM
+
+Claim ID: CLM-004
+Customer Name: Kiran Reddy
+Policy Number: POL-1004
+Incident Date: 2026-12-01
+Claim Amount: INR 92,000
+
+Incident Description:
+The customer's vehicle was damaged in a road accident.

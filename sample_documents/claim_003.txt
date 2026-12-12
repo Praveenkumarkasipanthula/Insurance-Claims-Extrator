@@ -1,0 +1,4 @@
+Insurance Claim ID: CLM-003
+Customer Name: Arjun Rao
+Policy Number: POL-1003
+Incident Date: 2026-11-28

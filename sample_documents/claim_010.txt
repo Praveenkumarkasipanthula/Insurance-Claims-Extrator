@@ -1,0 +1,10 @@
+Insurance Claim Form
+
+Claim ID: CLM-010
+Customer Name: Divya Rao
+Policy Number: POL-1010
+Incident Date: 2026-12-07
+Claim Amount: INR 84,000
+
+Incident Description:
+The customer reported damage to the vehicle after a road accident.
