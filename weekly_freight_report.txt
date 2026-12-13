@@ -1,0 +1,23 @@
+
+WEEKLY FREIGHT REPORT
+Date: 2026-12-13
+
+1. SHIPMENT SUMMARY
+Total shipments: 10
+Delivered shipments: 6
+Delayed shipments: 4
+
+2. PERFORMANCE METRICS
+Delivery rate: 60.00%
+Delay rate: 40.00%
+Average delivery time: 3.30 days
+
+3. ANOMALY DETECTION
+Warning: Delay rate is unusually high.
+
+4. DELAYED SHIPMENTS
+
+S102: Mumbai to Delhi, 5 days
+S104: Chennai to Mumbai, 4 days
+S107: Mumbai to Chennai, 6 days
+S109: Pune to Hyderabad, 5 days
