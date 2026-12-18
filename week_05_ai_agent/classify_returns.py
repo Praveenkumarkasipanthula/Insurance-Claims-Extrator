@@ -11,16 +11,8 @@ client = genai.Client(
     api_key=os.getenv("GEMINI_API_KEY")
 )
 
-# Sample customer emails
-emails = [
-    "I want to return my shoes. Order ID: ORD101.",
-    "My laptop is not working. Please refund me. Order ID: ORD102.",
-    "I received the wrong phone. I need a replacement. Order ID: ORD103.",
-    "Where is my order? Order ID: ORD104.",
-    "I want to return my watch because it is damaged. Order ID: ORD105."
-]
 
-for email in emails:
+def classify_email(email: str) -> dict:
 
     prompt = f"""
     Read the customer email and extract:
@@ -47,10 +39,4 @@ for email in emails:
         }
     )
 
-    result = json.loads(response.text)
-
-    print("\nCUSTOMER EMAIL:")
-    print(email)
-
-    print("CLASSIFICATION:")
-    print(json.dumps(result, indent=2))
+    return json.loads(response.text)

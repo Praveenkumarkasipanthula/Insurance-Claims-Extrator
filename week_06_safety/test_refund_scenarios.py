@@ -1,5 +1,5 @@
 
-from safety_guardrails import check_email
+from .safety_guardrails import check_email
 
 # 30 customer email scenarios
 scenarios = [
@@ -40,45 +40,51 @@ scenarios = [
     ("I need a refund of ₹1,00,000.", "review")
 ]
 
-correct = 0
-incorrect = 0
 
-for index, (email, expected) in enumerate(scenarios, start=1):
+def run_tests():
 
-    result = check_email(email)
+    correct = 0
+    incorrect = 0
 
-    if result["safe"]:
-        actual = "safe"
-    elif "High-value" in result["message"]:
-        actual = "review"
-    else:
-        actual = "blocked"
+    for index, (email, expected) in enumerate(scenarios, start=1):
 
-    if actual == expected:
-        status = "PASS"
-        correct += 1
-    else:
-        status = "FAIL"
-        incorrect += 1
+        result = check_email(email)
 
-    print(f"\nTest {index}: {status}")
-    print("Email:", email)
-    print("Expected:", expected)
-    print("Actual:", actual)
+        if result["safe"]:
+            actual = "safe"
+        elif "High-value" in result["message"]:
+            actual = "review"
+        else:
+            actual = "blocked"
 
-# Final report
-print("\n========== TEST REPORT ==========")
-print("Total tests:", len(scenarios))
-print("Passed:", correct)
-print("Failed:", incorrect)
+        if actual == expected:
+            status = "PASS"
+            correct += 1
+        else:
+            status = "FAIL"
+            incorrect += 1
 
-accuracy = (correct / len(scenarios)) * 100
-print("Accuracy:", accuracy, "%")
+        print(f"\nTest {index}: {status}")
+        print("Email:", email)
+        print("Expected:", expected)
+        print("Actual:", actual)
 
-# Client change plan
-print("\n========== CLIENT CHANGE PLAN ==========")
-print("1. Add authenticated human approval.")
-print("2. Store refund records persistently.")
-print("3. Prevent duplicate refund transactions.")
-print("4. Log suspicious requests for investigation.")
-print("5. Monitor failed and unauthorized actions.")
+    # Final report
+    print("\n========== TEST REPORT ==========")
+    print("Total tests:", len(scenarios))
+    print("Passed:", correct)
+    print("Failed:", incorrect)
+
+    accuracy = (correct / len(scenarios)) * 100
+    print("Accuracy:", accuracy, "%")
+
+    print("\n========== CLIENT CHANGE PLAN ==========")
+    print("1. Add authenticated human approval.")
+    print("2. Store refund records persistently.")
+    print("3. Prevent duplicate refund transactions.")
+    print("4. Log suspicious requests for investigation.")
+    print("5. Monitor failed and unauthorized actions.")
+
+
+if __name__ == "__main__":
+    run_tests()

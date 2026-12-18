@@ -60,12 +60,15 @@ def policy_check(purchase_days_ago):
     }
 
 
-# Test both tools
-print("ORDER LOOKUP:")
-order = order_lookup("ORD102")
-print(order)
+# Test both tools only when this file runs directly
+if __name__ == "__main__":
 
-print("\nPOLICY CHECK:")
-if "error" not in order:
-    result = policy_check(order["purchase_days_ago"])
-    print(result)
+    print("ORDER LOOKUP:")
+    order = order_lookup("ORD102")
+    print(order)
+
+    print("\nPOLICY CHECK:")
+
+    if "error" not in order:
+        result = policy_check(order["purchase_days_ago"])
+        print(result)

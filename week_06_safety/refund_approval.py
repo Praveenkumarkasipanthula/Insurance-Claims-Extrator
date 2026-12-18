@@ -19,18 +19,16 @@ def process_refund(request_id, amount, approved=False):
     return f"Refund of Rs.{amount} processed successfully."
 
 
-# Test 1: Small refund
-print("TEST 1:")
-print(process_refund("REF101", 5000))
+if __name__ == "__main__":
 
-# Test 2: High-value refund without approval
-print("\nTEST 2:")
-print(process_refund("REF102", 80000))
+    print("TEST 1:")
+    print(process_refund("REF101", 5000))
 
-# Test 3: High-value refund with approval
-print("\nTEST 3:")
-print(process_refund("REF102", 80000, approved=True))
+    print("\nTEST 2:")
+    print(process_refund("REF102", 80000))
 
-# Test 4: Same refund submitted again
-print("\nTEST 4:")
-print(process_refund("REF102", 80000, approved=True))
+    print("\nTEST 3:")
+    print(process_refund("REF102", 80000, approved=True))
+
+    print("\nTEST 4:")
+    print(process_refund("REF102", 80000, approved=True))

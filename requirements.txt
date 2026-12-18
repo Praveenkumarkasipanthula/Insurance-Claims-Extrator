@@ -1,5 +1,11 @@
+
 google-genai
 python-dotenv
 pymupdf
 pydantic
 jsonschema
+fastapi
+uvicorn
+chromadb
+matplotlib
+python-multipart
